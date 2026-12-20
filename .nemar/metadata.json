@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BigP3BCI Study S1 — 9x8 face/house paradigm (10 healthy subjects)",
-  "description": "This dataset contains 32-channel EEG recordings from 10 healthy participants performing a P300-based brain-computer interface speller task. It uses a 9x8 character grid with a face/house stimulus paradigm (Study S1 of BigP3BCI). Target and non-target events are annotated with HED tags. The dataset is a MOABB-derived version of the large public bigP3BCI collection.",
-  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier at 256 Hz from 32 channels in a standard 10-20 montage, with 60 Hz line frequency. Each participant completed one session in a laboratory setting with online feedback, using a calibration-then-test scheme for P300 detection.",
+  "description": "A P300-based brain-computer interface (BCI) speller dataset with 32-channel EEG from 10 healthy participants. This is Study S1 of the BigP3BCI collection and uses a 9x8 character grid with a face/house stimulus paradigm. Target and non-target visual events are annotated with HED. The recordings were converted to BIDS from the PhysioNet bigP3BCI release using MOABB.",
+  "methods_description": "EEG was recorded with a g.USBamp (g.tec) amplifier at 256 Hz from 32 channels placed according to the standard 10-20 montage. Participants completed a P300 speller task with a 9x8 character grid, with a calibration phase followed by online testing with feedback. Data were recorded in a laboratory setting, with a 60 Hz line frequency.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,10 @@
       "term": "P300"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "speller"
@@ -81,8 +84,9 @@
     ".json",
     ".md",
     ".tsv",
+    ".txt",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "203fe58caf65a78dd347e424f20ddc62958c6acfb786ab6b88c15c34b21ed325"
+  "source_hash": "d97ffed6bbced2d3e7f55f297ff83851bc851e5d8ffcb3e9cd107daedb22e913"
 }
